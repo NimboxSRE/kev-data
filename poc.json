@@ -2,14 +2,14 @@
  "title": "Public exploit/PoC availability on GitHub, curated by NimboxSRE",
  "source": "nomi-sec/PoC-in-GitHub",
  "note": "Señal de 'existe PoC público', filtrada por tracción; NO es explotación activa (eso es el KEV).",
- "commit": "4e1cb9a8b31dae30ee054483d1212ff09b80056b",
- "generated": "2026-12-02T04:29:52Z",
+ "commit": "dc8b51a8e43fe4e2925621e44cfcfece25be4fec",
+ "generated": "2026-12-05T04:23:10Z",
  "filters": {
   "minStars": 2,
   "minRepos": 2,
   "excludeForks": true
  },
- "count": 5413,
+ "count": 5440,
  "cves": {
   "CVE-1999-0016": {
    "repos": 2,
@@ -584,12 +584,13 @@
    ]
   },
   "CVE-2010-0738": {
-   "repos": 2,
+   "repos": 3,
    "stars": 1,
    "firstSeen": "2016-03-08",
    "top": [
     "https://github.com/gitcollect/jboss-autopwn",
-    "https://github.com/1872892142/jboss-autopwn-1"
+    "https://github.com/1872892142/jboss-autopwn-1",
+    "https://github.com/Jonathan1010/CVE-2010-0738"
    ]
   },
   "CVE-2010-1205": {
@@ -754,7 +755,7 @@
    ]
   },
   "CVE-2011-2523": {
-   "repos": 72,
+   "repos": 74,
    "stars": 15,
    "firstSeen": "2021-04-09",
    "top": [
@@ -951,11 +952,12 @@
    ]
   },
   "CVE-2012-3152": {
-   "repos": 1,
+   "repos": 2,
    "stars": 6,
    "firstSeen": "2026-05-15",
    "top": [
-    "https://github.com/abq0/rwsploit"
+    "https://github.com/abq0/rwsploit",
+    "https://github.com/Jonathan1010/CVE-2012-3152"
    ]
   },
   "CVE-2012-3153": {
@@ -1112,6 +1114,15 @@
     "https://github.com/Diamond975-py/FBI-Tor-Exploit-CVE-2013-1690"
    ]
   },
+  "CVE-2013-1965": {
+   "repos": 2,
+   "stars": 1,
+   "firstSeen": "2015-06-04",
+   "top": [
+    "https://github.com/cinno/CVE-2013-1965",
+    "https://github.com/Jonathan1010/CVE-2013-1965"
+   ]
+  },
   "CVE-2013-2028": {
    "repos": 9,
    "stars": 55,
@@ -1140,6 +1151,15 @@
     "https://github.com/GrrrDog/ACEDcup",
     "https://github.com/sa1g0n1337/Payload_CVE_2013_2186",
     "https://github.com/sa1g0n1337/CVE_2013_2186"
+   ]
+  },
+  "CVE-2013-2251": {
+   "repos": 2,
+   "stars": 0,
+   "firstSeen": "2023-08-04",
+   "top": [
+    "https://github.com/nth347/struts2-CVE-2013-2251",
+    "https://github.com/Jonathan1010/CVE-2013-2251"
    ]
   },
   "CVE-2013-2595": {
@@ -1306,6 +1326,15 @@
     "https://github.com/jeboo/bypasslkm"
    ]
   },
+  "CVE-2013-7285": {
+   "repos": 2,
+   "stars": 0,
+   "firstSeen": "2025-08-19",
+   "top": [
+    "https://github.com/shoucheng3/x-stream__xstream_CVE-2013-7285_1-4-6",
+    "https://github.com/Jonathan1010/CVE-2013-7285"
+   ]
+  },
   "CVE-2014-0038": {
    "repos": 2,
    "stars": 199,
@@ -1344,7 +1373,7 @@
   },
   "CVE-2014-0160": {
    "repos": 78,
-   "stars": 2370,
+   "stars": 2371,
    "firstSeen": "2014-04-07",
    "top": [
     "https://github.com/FiloSottile/Heartbleed",
@@ -1455,20 +1484,22 @@
    ]
   },
   "CVE-2014-2321": {
-   "repos": 2,
+   "repos": 3,
    "stars": 3,
    "firstSeen": "2021-06-24",
    "top": [
     "https://github.com/injectionmethod/ZTE-Vuln-4-Skids",
-    "https://github.com/injectionmethod/Windows-ZTE-Loader"
+    "https://github.com/injectionmethod/Windows-ZTE-Loader",
+    "https://github.com/Jonathan1010/CVE-2014-2321"
    ]
   },
   "CVE-2014-2323": {
-   "repos": 1,
+   "repos": 2,
    "stars": 8,
    "firstSeen": "2015-10-08",
    "top": [
-    "https://github.com/cirocosta/lighty-sqlinj-demo"
+    "https://github.com/cirocosta/lighty-sqlinj-demo",
+    "https://github.com/Jonathan1010/CVE-2014-2323"
    ]
   },
   "CVE-2014-2324": {
@@ -1524,6 +1555,15 @@
     "https://github.com/dangtunguyen/TowelRoot"
    ]
   },
+  "CVE-2014-3206": {
+   "repos": 2,
+   "stars": 0,
+   "firstSeen": "2024-12-29",
+   "top": [
+    "https://github.com/laccart/CVE-2014-3206",
+    "https://github.com/Jonathan1010/CVE-2014-3206"
+   ]
+  },
   "CVE-2014-3341": {
    "repos": 1,
    "stars": 4,
@@ -1570,7 +1610,7 @@
    ]
   },
   "CVE-2014-3704": {
-   "repos": 7,
+   "repos": 8,
    "stars": 3,
    "firstSeen": "2018-07-11",
    "top": [
@@ -1710,7 +1750,7 @@
    ]
   },
   "CVE-2014-6271": {
-   "repos": 97,
+   "repos": 98,
    "stars": 232,
    "firstSeen": "2014-09-24",
    "top": [
@@ -1948,7 +1988,7 @@
    ]
   },
   "CVE-2015-10141": {
-   "repos": 3,
+   "repos": 4,
    "stars": 31,
    "firstSeen": "2022-07-04",
    "top": [
@@ -2091,7 +2131,7 @@
    ]
   },
   "CVE-2015-1635": {
-   "repos": 13,
+   "repos": 14,
    "stars": 10,
    "firstSeen": "2015-04-16",
    "top": [
@@ -2161,8 +2201,8 @@
    ]
   },
   "CVE-2015-2291": {
-   "repos": 4,
-   "stars": 6,
+   "repos": 3,
+   "stars": 7,
    "firstSeen": "2020-02-22",
    "top": [
     "https://github.com/Tare05/Intel-CVE-2015-2291",
@@ -2423,8 +2463,8 @@
    "firstSeen": "2025-09-06",
    "top": [
     "https://github.com/avielzecharia/CVE-2015-5736",
-    "https://github.com/RainbowDynamix/FortiLOL",
-    "https://github.com/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736"
+    "https://github.com/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736",
+    "https://github.com/RainbowDynamix/FortiLOL"
    ]
   },
   "CVE-2015-5932": {
@@ -2581,11 +2621,12 @@
    ]
   },
   "CVE-2015-7501": {
-   "repos": 1,
+   "repos": 2,
    "stars": 22,
    "firstSeen": "2020-02-21",
    "top": [
-    "https://github.com/ianxtianxt/CVE-2015-7501"
+    "https://github.com/ianxtianxt/CVE-2015-7501",
+    "https://github.com/Jonathan1010/CVE-2015-7501"
    ]
   },
   "CVE-2015-7545": {
@@ -2641,7 +2682,7 @@
    ]
   },
   "CVE-2015-8351": {
-   "repos": 3,
+   "repos": 4,
    "stars": 2,
    "firstSeen": "2021-08-06",
    "top": [
@@ -2842,7 +2883,7 @@
    ]
   },
   "CVE-2016-10033": {
-   "repos": 18,
+   "repos": 19,
    "stars": 409,
    "firstSeen": "2016-12-26",
    "top": [
@@ -2948,6 +2989,15 @@
     "https://github.com/jgajek/killasa"
    ]
   },
+  "CVE-2016-15042": {
+   "repos": 2,
+   "stars": 1,
+   "firstSeen": "2025-09-03",
+   "top": [
+    "https://github.com/ImBIOS/lab-cve-2016-15042",
+    "https://github.com/Jonathan1010/CVE-2016-15042"
+   ]
+  },
   "CVE-2016-1542": {
    "repos": 2,
    "stars": 20,
@@ -2958,11 +3008,12 @@
    ]
   },
   "CVE-2016-1555": {
-   "repos": 1,
+   "repos": 2,
    "stars": 2,
    "firstSeen": "2018-10-06",
    "top": [
-    "https://github.com/ide0x90/cve-2016-1555"
+    "https://github.com/ide0x90/cve-2016-1555",
+    "https://github.com/Jonathan1010/CVE-2016-1555"
    ]
   },
   "CVE-2016-1757": {
@@ -3119,7 +3170,7 @@
    ]
   },
   "CVE-2016-3088": {
-   "repos": 9,
+   "repos": 10,
    "stars": 86,
    "firstSeen": "2020-07-31",
    "top": [
@@ -3345,7 +3396,7 @@
    ]
   },
   "CVE-2016-5734": {
-   "repos": 3,
+   "repos": 4,
    "stars": 1,
    "firstSeen": "2016-07-08",
    "top": [
@@ -3569,7 +3620,7 @@
    ]
   },
   "CVE-2016-8869": {
-   "repos": 3,
+   "repos": 4,
    "stars": 7,
    "firstSeen": "2016-11-02",
    "top": [
@@ -3748,7 +3799,7 @@
   },
   "CVE-2017-0564": {
    "repos": 1,
-   "stars": 7,
+   "stars": 6,
    "firstSeen": "2018-01-11",
    "top": [
     "https://github.com/outmains/CVE-2017-0564-ION-PoC"
@@ -4032,7 +4083,7 @@
    ]
   },
   "CVE-2017-12149": {
-   "repos": 11,
+   "repos": 12,
    "stars": 210,
    "firstSeen": "2017-11-21",
    "top": [
@@ -4042,7 +4093,7 @@
    ]
   },
   "CVE-2017-12542": {
-   "repos": 4,
+   "repos": 5,
    "stars": 90,
    "firstSeen": "2018-02-05",
    "top": [
@@ -4082,7 +4133,7 @@
    ]
   },
   "CVE-2017-12629": {
-   "repos": 3,
+   "repos": 4,
    "stars": 0,
    "firstSeen": "2025-08-01",
    "top": [
@@ -4092,7 +4143,7 @@
    ]
   },
   "CVE-2017-12635": {
-   "repos": 5,
+   "repos": 6,
    "stars": 10,
    "firstSeen": "2019-11-07",
    "top": [
@@ -4257,7 +4308,7 @@
    ]
   },
   "CVE-2017-15944": {
-   "repos": 4,
+   "repos": 5,
    "stars": 6,
    "firstSeen": "2017-12-19",
    "top": [
@@ -4617,7 +4668,7 @@
   },
   "CVE-2017-5645": {
    "repos": 2,
-   "stars": 92,
+   "stars": 91,
    "firstSeen": "2017-08-04",
    "top": [
     "https://github.com/pimps/CVE-2017-5645",
@@ -5048,7 +5099,7 @@
   },
   "CVE-2017-9248": {
    "repos": 7,
-   "stars": 177,
+   "stars": 176,
    "firstSeen": "2018-01-16",
    "top": [
     "https://github.com/bao7uo/dp_crypto",
@@ -7003,7 +7054,7 @@
   },
   "CVE-2018-7600": {
    "repos": 56,
-   "stars": 600,
+   "stars": 601,
    "firstSeen": "2018-03-30",
    "top": [
     "https://github.com/dreadlocked/Drupalgeddon2",
@@ -7442,7 +7493,7 @@
   },
   "CVE-2019-0708": {
    "repos": 123,
-   "stars": 1186,
+   "stars": 1188,
    "firstSeen": "2019-05-14",
    "top": [
     "https://github.com/Ekultek/BlueKeep",
@@ -7828,7 +7879,7 @@
   },
   "CVE-2019-11358": {
    "repos": 6,
-   "stars": 327,
+   "stars": 329,
    "firstSeen": "2019-03-30",
    "top": [
     "https://github.com/chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020",
@@ -8013,11 +8064,12 @@
    ]
   },
   "CVE-2019-12181": {
-   "repos": 1,
+   "repos": 2,
    "stars": 7,
    "firstSeen": "2019-06-12",
    "top": [
-    "https://github.com/mavlevin/CVE-2019-12181"
+    "https://github.com/mavlevin/CVE-2019-12181",
+    "https://github.com/marinovharisan/CVE-2019-12181"
    ]
   },
   "CVE-2019-12185": {
@@ -8656,7 +8708,7 @@
    ]
   },
   "CVE-2019-16098": {
-   "repos": 6,
+   "repos": 7,
    "stars": 201,
    "firstSeen": "2019-09-10",
    "top": [
@@ -8875,7 +8927,7 @@
   },
   "CVE-2019-17558": {
    "repos": 7,
-   "stars": 4297,
+   "stars": 4294,
    "firstSeen": "2020-03-27",
    "top": [
     "https://github.com/zhzyker/exphub",
@@ -9304,7 +9356,7 @@
   },
   "CVE-2019-2215": {
    "repos": 41,
-   "stars": 138,
+   "stars": 139,
    "firstSeen": "2019-10-04",
    "top": [
     "https://github.com/kangtastic/cve-2019-2215",
@@ -9404,7 +9456,7 @@
    ]
   },
   "CVE-2019-3396": {
-   "repos": 22,
+   "repos": 23,
    "stars": 174,
    "firstSeen": "2019-04-09",
    "top": [
@@ -10271,7 +10323,7 @@
   },
   "CVE-2020-0001": {
    "repos": 1,
-   "stars": 11,
+   "stars": 12,
    "firstSeen": "2021-01-06",
    "top": [
     "https://github.com/Zachinio/CVE-2020-0001"
@@ -11574,7 +11626,7 @@
   },
   "CVE-2020-14882": {
    "repos": 37,
-   "stars": 4297,
+   "stars": 4294,
    "firstSeen": "2020-04-01",
    "top": [
     "https://github.com/zhzyker/exphub",
@@ -13991,7 +14043,7 @@
   },
   "CVE-2021-1675": {
    "repos": 48,
-   "stars": 2012,
+   "stars": 2014,
    "firstSeen": "2021-06-29",
    "top": [
     "https://github.com/cube0x0/CVE-2021-1675",
@@ -14028,7 +14080,7 @@
   },
   "CVE-2021-1931": {
    "repos": 4,
-   "stars": 240,
+   "stars": 243,
    "firstSeen": "2025-05-04",
    "top": [
     "https://github.com/starseed12345/QuestStack",
@@ -14236,7 +14288,7 @@
   },
   "CVE-2021-21315": {
    "repos": 6,
-   "stars": 158,
+   "stars": 159,
    "firstSeen": "2021-03-01",
    "top": [
     "https://github.com/ForbiddenProgrammer/CVE-2021-21315-PoC",
@@ -14508,7 +14560,7 @@
    ]
   },
   "CVE-2021-22555": {
-   "repos": 13,
+   "repos": 15,
    "stars": 40,
    "firstSeen": "2021-07-15",
    "top": [
@@ -14624,15 +14676,6 @@
    "top": [
     "https://github.com/fazilbaig1/CVE-2021-23383",
     "https://github.com/dn9uy3n/Check-CVE-2021-23383"
-   ]
-  },
-  "CVE-2021-23410": {
-   "repos": 2,
-   "stars": 1,
-   "firstSeen": "2021-07-24",
-   "top": [
-    "https://github.com/azu/msgpack-CVE-2021-23410-test",
-    "https://github.com/risvensehiraxt/msgpack-CVE-2021-23410-test.hpp"
    ]
   },
   "CVE-2021-23758": {
@@ -16006,7 +16049,7 @@
   },
   "CVE-2021-33909": {
    "repos": 4,
-   "stars": 77,
+   "stars": 78,
    "firstSeen": "2021-07-21",
    "top": [
     "https://github.com/Liang2580/CVE-2021-33909",
@@ -16304,7 +16347,7 @@
   },
   "CVE-2021-36260": {
    "repos": 14,
-   "stars": 400,
+   "stars": 401,
    "firstSeen": "2021-10-18",
    "top": [
     "https://github.com/tamim1089/HikvisionExploiter",
@@ -16754,7 +16797,7 @@
   },
   "CVE-2021-4034": {
    "repos": 186,
-   "stars": 2052,
+   "stars": 2053,
    "firstSeen": "2022-01-25",
    "top": [
     "https://github.com/berdav/CVE-2021-4034",
@@ -16824,7 +16867,7 @@
   },
   "CVE-2021-40444": {
    "repos": 35,
-   "stars": 1867,
+   "stars": 1871,
    "firstSeen": "2021-09-08",
    "top": [
     "https://github.com/lockedbyte/CVE-2021-40444",
@@ -17036,7 +17079,7 @@
    ]
   },
   "CVE-2021-41773": {
-   "repos": 182,
+   "repos": 184,
    "stars": 211,
    "firstSeen": "2021-10-05",
    "top": [
@@ -17183,7 +17226,7 @@
    ]
   },
   "CVE-2021-42574": {
-   "repos": 12,
+   "repos": 13,
    "stars": 8,
    "firstSeen": "2021-11-01",
    "top": [
@@ -18047,7 +18090,7 @@
    ]
   },
   "CVE-2022-0543": {
-   "repos": 7,
+   "repos": 8,
    "stars": 95,
    "firstSeen": "2022-03-16",
    "top": [
@@ -18319,7 +18362,7 @@
    ]
   },
   "CVE-2022-1471": {
-   "repos": 7,
+   "repos": 8,
    "stars": 8,
    "firstSeen": "2023-03-02",
    "top": [
@@ -18483,7 +18526,7 @@
   },
   "CVE-2022-20452": {
    "repos": 1,
-   "stars": 355,
+   "stars": 356,
    "firstSeen": "2023-01-10",
    "top": [
     "https://github.com/michalbednarski/LeakValue"
@@ -18678,7 +18721,7 @@
    "firstSeen": "2022-01-11",
    "top": [
     "https://github.com/ZZ-SOCMAP/CVE-2022-21907",
-    "https://github.com/polakow/CVE-2022-21907",
+    "https://github.com/k0wk0w/CVE-2022-21907",
     "https://github.com/p0dalirius/CVE-2022-21907-http.sys"
    ]
   },
@@ -18726,7 +18769,7 @@
   },
   "CVE-2022-22063": {
    "repos": 1,
-   "stars": 47,
+   "stars": 48,
    "firstSeen": "2022-12-27",
    "top": [
     "https://github.com/msm8916-mainline/CVE-2022-22063"
@@ -18847,7 +18890,7 @@
    ]
   },
   "CVE-2022-22947": {
-   "repos": 62,
+   "repos": 63,
    "stars": 221,
    "firstSeen": "2022-03-02",
    "top": [
@@ -19836,7 +19879,7 @@
   },
   "CVE-2022-27254": {
    "repos": 1,
-   "stars": 465,
+   "stars": 464,
    "firstSeen": "2022-03-23",
    "top": [
     "https://github.com/nonamecoder/CVE-2022-27254"
@@ -20652,7 +20695,7 @@
   },
   "CVE-2022-32947": {
    "repos": 1,
-   "stars": 197,
+   "stars": 196,
    "firstSeen": "2023-09-17",
    "top": [
     "https://github.com/hoshinolina/agx-exploit"
@@ -21242,7 +21285,7 @@
   },
   "CVE-2022-38691": {
    "repos": 1,
-   "stars": 119,
+   "stars": 120,
    "firstSeen": "2023-12-01",
    "top": [
     "https://github.com/TomKing062/CVE-2022-38691_38692"
@@ -21250,7 +21293,7 @@
   },
   "CVE-2022-38694": {
    "repos": 19,
-   "stars": 663,
+   "stars": 664,
    "firstSeen": "2023-06-10",
    "top": [
     "https://github.com/TomKing062/CVE-2022-38694_unlock_bootloader",
@@ -21715,7 +21758,7 @@
   },
   "CVE-2022-42005": {
    "repos": 1,
-   "stars": 11,
+   "stars": 12,
    "firstSeen": "2026-05-31",
    "top": [
     "https://github.com/AnalyticETH/tesla-security-research"
@@ -21752,7 +21795,7 @@
    "top": [
     "https://github.com/scrt/cve-2022-42475",
     "https://github.com/0xhaggis/CVE-2022-42475",
-    "https://github.com/P4x1s/CVE-2022-42475-RCE-POC"
+    "https://github.com/CKevens/CVE-2022-42475-RCE-POC"
    ]
   },
   "CVE-2022-4262": {
@@ -21823,15 +21866,6 @@
    "firstSeen": "2022-11-10",
    "top": [
     "https://github.com/maikroservice/CVE-2022-43332"
-   ]
-  },
-  "CVE-2022-4361": {
-   "repos": 2,
-   "stars": 0,
-   "firstSeen": "2025-08-16",
-   "top": [
-    "https://github.com/shoucheng3/keycloak__keycloak_CVE-2022-4361_21-1-1",
-    "https://github.com/faccimatteo/CVE-2022-4361"
    ]
   },
   "CVE-2022-43680": {
@@ -22144,7 +22178,7 @@
   },
   "CVE-2022-46689": {
    "repos": 13,
-   "stars": 883,
+   "stars": 882,
    "firstSeen": "2022-12-17",
    "top": [
     "https://github.com/ginsudev/WDBFontOverwrite",
@@ -22972,7 +23006,7 @@
    "top": [
     "https://github.com/n3m1sys/CVE-2023-22809-sudoedit-privesc",
     "https://github.com/M4fiaB0y/CVE-2023-22809",
-    "https://github.com/P4x1s/CVE-2023-22809-sudo-POC"
+    "https://github.com/CKevens/CVE-2023-22809-sudo-POC"
    ]
   },
   "CVE-2023-22884": {
@@ -23867,7 +23901,7 @@
   },
   "CVE-2023-29360": {
    "repos": 3,
-   "stars": 155,
+   "stars": 156,
    "firstSeen": "2023-09-24",
    "top": [
     "https://github.com/Nero22k/cve-2023-29360",
@@ -23926,7 +23960,7 @@
    "firstSeen": "2023-05-23",
    "top": [
     "https://github.com/1820112015/CVE-2023-29923",
-    "https://github.com/P4x1s/CVE-2023-29923-Scan",
+    "https://github.com/CKevens/CVE-2023-29923-Scan",
     "https://github.com/Le1a/CVE-2023-29923"
    ]
   },
@@ -24477,7 +24511,7 @@
    ]
   },
   "CVE-2023-33107": {
-   "repos": 4,
+   "repos": 5,
    "stars": 8,
    "firstSeen": "2026-02-05",
    "top": [
@@ -24628,7 +24662,7 @@
    "stars": 3,
    "firstSeen": "2023-05-19",
    "top": [
-    "https://github.com/P4x1s/CVE-2023-33829-POC",
+    "https://github.com/CKevens/CVE-2023-33829-POC",
     "https://github.com/n3gox/CVE-2023-33829"
    ]
   },
@@ -24729,7 +24763,7 @@
    ]
   },
   "CVE-2023-34362": {
-   "repos": 19,
+   "repos": 20,
    "stars": 140,
    "firstSeen": "2023-06-06",
    "top": [
@@ -24936,7 +24970,7 @@
   },
   "CVE-2023-35671": {
    "repos": 1,
-   "stars": 74,
+   "stars": 75,
    "firstSeen": "2023-09-01",
    "top": [
     "https://github.com/MrTiz/CVE-2023-35671"
@@ -25451,7 +25485,7 @@
    ]
   },
   "CVE-2023-38831": {
-   "repos": 62,
+   "repos": 63,
    "stars": 782,
    "firstSeen": "2023-08-24",
    "top": [
@@ -26122,7 +26156,7 @@
   },
   "CVE-2023-45866": {
    "repos": 12,
-   "stars": 1921,
+   "stars": 1922,
    "firstSeen": "2024-01-16",
    "top": [
     "https://github.com/pentestfunctions/BlueDucky",
@@ -26945,7 +26979,7 @@
   },
   "CVE-2023-6319": {
    "repos": 1,
-   "stars": 56,
+   "stars": 57,
    "firstSeen": "2024-04-11",
    "top": [
     "https://github.com/illixion/root-my-webos-tv"
@@ -26987,7 +27021,7 @@
   },
   "CVE-2023-6702": {
    "repos": 1,
-   "stars": 88,
+   "stars": 89,
    "firstSeen": "2024-06-02",
    "top": [
     "https://github.com/kaist-hacking/CVE-2023-6702"
@@ -27400,7 +27434,7 @@
   },
   "CVE-2024-1086": {
    "repos": 18,
-   "stars": 2463,
+   "stars": 2462,
    "firstSeen": "2024-03-20",
    "top": [
     "https://github.com/Notselwyn/CVE-2024-1086",
@@ -28517,7 +28551,7 @@
   },
   "CVE-2024-2473": {
    "repos": 1,
-   "stars": 2,
+   "stars": 3,
    "firstSeen": "2026-03-23",
    "top": [
     "https://github.com/M4xSec/CVE-2024-2473"
@@ -29257,7 +29291,7 @@
    ]
   },
   "CVE-2024-30088": {
-   "repos": 10,
+   "repos": 11,
    "stars": 535,
    "firstSeen": "2024-06-24",
    "top": [
@@ -29359,8 +29393,8 @@
    ]
   },
   "CVE-2024-31317": {
-   "repos": 14,
-   "stars": 98,
+   "repos": 15,
+   "stars": 99,
    "firstSeen": "2024-12-05",
    "top": [
     "https://github.com/wqry085/PoC-Deployer-System",
@@ -30576,7 +30610,7 @@
   },
   "CVE-2024-42642": {
    "repos": 1,
-   "stars": 14,
+   "stars": 13,
    "firstSeen": "2024-08-30",
    "top": [
     "https://github.com/VL4DR/CVE-2024-42642"
@@ -30971,7 +31005,7 @@
    ]
   },
   "CVE-2024-4577": {
-   "repos": 75,
+   "repos": 76,
    "stars": 327,
    "firstSeen": "2024-06-07",
    "top": [
@@ -31278,7 +31312,7 @@
   },
   "CVE-2024-49039": {
    "repos": 2,
-   "stars": 150,
+   "stars": 151,
    "firstSeen": "2024-11-19",
    "top": [
     "https://github.com/je5442804/WPTaskScheduler_CVE-2024-49039",
@@ -31342,7 +31376,7 @@
    ]
   },
   "CVE-2024-4956": {
-   "repos": 17,
+   "repos": 18,
    "stars": 17,
    "firstSeen": "2024-05-23",
    "top": [
@@ -32829,6 +32863,15 @@
     "https://github.com/iSee857/CVE-2025-0411-PoC"
    ]
   },
+  "CVE-2025-0868": {
+   "repos": 2,
+   "stars": 1,
+   "firstSeen": "2025-05-25",
+   "top": [
+    "https://github.com/aidana-gift/CVE-2025-0868",
+    "https://github.com/Jonathan1010/CVE-2025-0868"
+   ]
+  },
   "CVE-2025-0890": {
    "repos": 2,
    "stars": 0,
@@ -32847,7 +32890,7 @@
    ]
   },
   "CVE-2025-10035": {
-   "repos": 4,
+   "repos": 5,
    "stars": 18,
    "firstSeen": "2025-09-20",
    "top": [
@@ -32891,7 +32934,7 @@
   },
   "CVE-2025-10184": {
    "repos": 4,
-   "stars": 387,
+   "stars": 385,
    "firstSeen": "2025-09-24",
    "top": [
     "https://github.com/yuuouu/ColorOS-CVE-2025-10184",
@@ -32919,12 +32962,13 @@
    ]
   },
   "CVE-2025-10353": {
-   "repos": 2,
+   "repos": 3,
    "stars": 2,
    "firstSeen": "2025-10-08",
    "top": [
     "https://github.com/tempiltin/CVE-2025-10353-POC",
-    "https://github.com/ivansmc/CVE-2025-10353-POC"
+    "https://github.com/ivansmc/CVE-2025-10353-POC",
+    "https://github.com/Jonathan1010/CVE-2025-10353"
    ]
   },
   "CVE-2025-1055": {
@@ -33004,6 +33048,15 @@
     "https://github.com/Nxploited/CVE-2025-11170"
    ]
   },
+  "CVE-2025-11201": {
+   "repos": 2,
+   "stars": 0,
+   "firstSeen": "2026-09-27",
+   "top": [
+    "https://github.com/rmhowe425/POC-CVE-2025-11201",
+    "https://github.com/Jonathan1010/CVE-2025-11201"
+   ]
+  },
   "CVE-2025-1122": {
    "repos": 3,
    "stars": 3,
@@ -33050,7 +33103,7 @@
    ]
   },
   "CVE-2025-11953": {
-   "repos": 3,
+   "repos": 4,
    "stars": 4,
    "firstSeen": "2025-11-04",
    "top": [
@@ -33128,12 +33181,13 @@
    ]
   },
   "CVE-2025-1302": {
-   "repos": 2,
+   "repos": 3,
    "stars": 21,
    "firstSeen": "2025-02-25",
    "top": [
     "https://github.com/EQSTLab/CVE-2025-1302",
-    "https://github.com/abrewer251/CVE-2025-1302_jsonpath-plus_RCE"
+    "https://github.com/abrewer251/CVE-2025-1302_jsonpath-plus_RCE",
+    "https://github.com/Jonathan1010/CVE-2025-1302"
    ]
   },
   "CVE-2025-1304": {
@@ -33161,20 +33215,22 @@
    ]
   },
   "CVE-2025-13342": {
-   "repos": 2,
+   "repos": 3,
    "stars": 0,
    "firstSeen": "2025-12-09",
    "top": [
     "https://github.com/Altelus1/CVE-2025-13342",
-    "https://github.com/Nxploited/CVE-2025-13342"
+    "https://github.com/Nxploited/CVE-2025-13342",
+    "https://github.com/Jonathan1010/CVE-2025-13342"
    ]
   },
   "CVE-2025-1338": {
-   "repos": 1,
+   "repos": 2,
    "stars": 2,
    "firstSeen": "2025-10-04",
    "top": [
-    "https://github.com/jxcaxtc/CVE-2025-1338"
+    "https://github.com/jxcaxtc/CVE-2025-1338",
+    "https://github.com/Jonathan1010/CVE-2025-1338"
    ]
   },
   "CVE-2025-13390": {
@@ -33187,7 +33243,7 @@
    ]
   },
   "CVE-2025-13486": {
-   "repos": 6,
+   "repos": 7,
    "stars": 5,
    "firstSeen": "2025-12-04",
    "top": [
@@ -33326,14 +33382,6 @@
     "https://github.com/KTN1990/CVE-2025-14998"
    ]
   },
-  "CVE-2025-15001": {
-   "repos": 1,
-   "stars": 2,
-   "firstSeen": "2026-08-01",
-   "top": [
-    "https://github.com/r00thex/CVE-2025-15001-Exploit"
-   ]
-  },
   "CVE-2025-15276": {
    "repos": 1,
    "stars": 2,
@@ -33370,7 +33418,7 @@
    ]
   },
   "CVE-2025-1661": {
-   "repos": 4,
+   "repos": 5,
    "stars": 1,
    "firstSeen": "2025-03-13",
    "top": [
@@ -33405,7 +33453,7 @@
    ]
   },
   "CVE-2025-1974": {
-   "repos": 25,
+   "repos": 26,
    "stars": 98,
    "firstSeen": "2025-03-24",
    "top": [
@@ -33463,13 +33511,22 @@
    ]
   },
   "CVE-2025-20281": {
-   "repos": 3,
+   "repos": 4,
    "stars": 21,
    "firstSeen": "2025-06-27",
    "top": [
     "https://github.com/abrewer251/CVE-2025-20281-2-Cisco-ISE-RCE",
     "https://github.com/grupooruss/CVE-2025-20281-Cisco",
     "https://github.com/ill-deed/Cisco-CVE-2025-20281-illdeed"
+   ]
+  },
+  "CVE-2025-20282": {
+   "repos": 2,
+   "stars": 1,
+   "firstSeen": "2025-07-01",
+   "top": [
+    "https://github.com/skadevare/CiscoISE-CVE-2025-20282-POC",
+    "https://github.com/Jonathan1010/CVE-2025-20282"
    ]
   },
   "CVE-2025-20333": {
@@ -33618,14 +33675,14 @@
   },
   "CVE-2025-22441": {
    "repos": 1,
-   "stars": 110,
+   "stars": 111,
    "firstSeen": "2025-10-08",
    "top": [
     "https://github.com/michalbednarski/ResourcePoison"
    ]
   },
   "CVE-2025-22457": {
-   "repos": 6,
+   "repos": 7,
    "stars": 73,
    "firstSeen": "2025-04-08",
    "top": [
@@ -33651,12 +33708,13 @@
    ]
   },
   "CVE-2025-22777": {
-   "repos": 2,
+   "repos": 3,
    "stars": 1,
    "firstSeen": "2025-01-11",
    "top": [
     "https://github.com/RandomRobbieBF/CVE-2025-22777",
-    "https://github.com/gduma-phData/patch-CVE-2025-22777"
+    "https://github.com/gduma-phData/patch-CVE-2025-22777",
+    "https://github.com/Jonathan1010/CVE-2025-22777"
    ]
   },
   "CVE-2025-22783": {
@@ -33684,7 +33742,7 @@
    ]
   },
   "CVE-2025-2294": {
-   "repos": 9,
+   "repos": 10,
    "stars": 3,
    "firstSeen": "2025-03-27",
    "top": [
@@ -33745,13 +33803,22 @@
    ]
   },
   "CVE-2025-23061": {
-   "repos": 3,
+   "repos": 4,
    "stars": 0,
    "firstSeen": "2025-12-11",
    "top": [
     "https://github.com/open-flaw/CVE-2025-23061",
     "https://github.com/amikanev/CVE-2025-23061-LAB",
     "https://github.com/avgustavo/cve-2025-23061-usp"
+   ]
+  },
+  "CVE-2025-23211": {
+   "repos": 2,
+   "stars": 0,
+   "firstSeen": "2026-08-12",
+   "top": [
+    "https://github.com/IIxoskeletonII/DataPrivacy-CVE-2025-23211",
+    "https://github.com/Jonathan1010/CVE-2025-23211"
    ]
   },
   "CVE-2025-23247": {
@@ -33808,7 +33875,7 @@
    ]
   },
   "CVE-2025-24016": {
-   "repos": 9,
+   "repos": 10,
    "stars": 43,
    "firstSeen": "2025-02-13",
    "top": [
@@ -33990,7 +34057,7 @@
    ]
   },
   "CVE-2025-24893": {
-   "repos": 45,
+   "repos": 46,
    "stars": 23,
    "firstSeen": "2025-02-25",
    "top": [
@@ -34074,7 +34141,7 @@
    ]
   },
   "CVE-2025-25257": {
-   "repos": 12,
+   "repos": 13,
    "stars": 100,
    "firstSeen": "2025-07-10",
    "top": [
@@ -34392,6 +34459,14 @@
     "https://github.com/Crystallen1/CVE-2025-27636-demo"
    ]
   },
+  "CVE-2025-27740": {
+   "repos": 1,
+   "stars": 7,
+   "firstSeen": "2026-10-27",
+   "top": [
+    "https://github.com/Dannners/CVE-2025-27740_POC"
+   ]
+  },
   "CVE-2025-2775": {
    "repos": 1,
    "stars": 12,
@@ -34532,8 +34607,8 @@
    ]
   },
   "CVE-2025-29927": {
-   "repos": 135,
-   "stars": 104,
+   "repos": 137,
+   "stars": 103,
    "firstSeen": "2025-03-22",
    "top": [
     "https://github.com/aydinnyunus/CVE-2025-29927",
@@ -34580,7 +34655,7 @@
   },
   "CVE-2025-30208": {
    "repos": 25,
-   "stars": 194,
+   "stars": 193,
    "firstSeen": "2025-03-26",
    "top": [
     "https://github.com/ThumpBo/CVE-2025-30208-EXP",
@@ -34674,7 +34749,7 @@
   },
   "CVE-2025-31200": {
    "repos": 4,
-   "stars": 211,
+   "stars": 212,
    "firstSeen": "2025-04-21",
    "top": [
     "https://github.com/JGoyd/iOS-Attack-Chain-CVE-2025-31200-CVE-2025-31201",
@@ -35017,7 +35092,7 @@
   },
   "CVE-2025-34040": {
    "repos": 1,
-   "stars": 2,
+   "stars": 3,
    "firstSeen": "2025-08-29",
    "top": [
     "https://github.com/jisi-001/CVE-2025-34040Exp"
@@ -35132,7 +35207,7 @@
   },
   "CVE-2025-36911": {
    "repos": 12,
-   "stars": 866,
+   "stars": 867,
    "firstSeen": "2026-01-17",
    "top": [
     "https://github.com/zalexdev/wpair-app",
@@ -35159,12 +35234,13 @@
    ]
   },
   "CVE-2025-37899": {
-   "repos": 2,
+   "repos": 3,
    "stars": 354,
    "firstSeen": "2025-05-22",
    "top": [
     "https://github.com/SeanHeelan/o3_finds_cve-2025-37899",
-    "https://github.com/vett3x/SMB-LINUX-CVE-2025-37899"
+    "https://github.com/vett3x/SMB-LINUX-CVE-2025-37899",
+    "https://github.com/ccss17/o3_finds_cve-2025-37899"
    ]
   },
   "CVE-2025-37947": {
@@ -35195,7 +35271,7 @@
   },
   "CVE-2025-38352": {
    "repos": 6,
-   "stars": 314,
+   "stars": 315,
    "firstSeen": "2025-12-21",
    "top": [
     "https://github.com/farazsth98/chronomaly",
@@ -35464,7 +35540,7 @@
   },
   "CVE-2025-41450": {
    "repos": 3,
-   "stars": 11,
+   "stars": 12,
    "firstSeen": "2026-10-13",
    "top": [
     "https://github.com/msuiche/fromagegate",
@@ -35527,7 +35603,7 @@
   },
   "CVE-2025-43300": {
    "repos": 5,
-   "stars": 119,
+   "stars": 120,
    "firstSeen": "2025-08-24",
    "top": [
     "https://github.com/hunters-sec/CVE-2025-43300",
@@ -35733,13 +35809,13 @@
    ]
   },
   "CVE-2025-4609": {
-   "repos": 4,
+   "repos": 5,
    "stars": 0,
-   "firstSeen": "2026-11-09",
+   "firstSeen": "2026-11-07",
    "top": [
+    "https://github.com/alexlingerie/cve-2025-4609-mojo-poc",
     "https://github.com/nek-3231/cve-2025-4609-mojo-poc",
-    "https://github.com/santiagovillalobos6900-commits/cve-2025-4609-mojo-poc",
-    "https://github.com/vobando0077/cve-2025-4609-mojo-poc"
+    "https://github.com/santiagovillalobos6900-commits/cve-2025-4609-mojo-poc"
    ]
   },
   "CVE-2025-46171": {
@@ -36007,7 +36083,7 @@
   },
   "CVE-2025-48561": {
    "repos": 2,
-   "stars": 19,
+   "stars": 20,
    "firstSeen": "2025-10-27",
    "top": [
     "https://github.com/demining/Pixnapping-Attack-on-Android",
@@ -36089,7 +36165,7 @@
   },
   "CVE-2025-48804": {
    "repos": 1,
-   "stars": 252,
+   "stars": 253,
    "firstSeen": "2026-04-30",
    "top": [
     "https://github.com/garatc/BitUnlocker"
@@ -36107,7 +36183,7 @@
   },
   "CVE-2025-48907": {
    "repos": 1,
-   "stars": 2,
+   "stars": 3,
    "firstSeen": "2026-06-22",
    "top": [
     "https://github.com/0xgh057r3c0n/CVE-2026-48907"
@@ -36204,7 +36280,7 @@
    ]
   },
   "CVE-2025-49844": {
-   "repos": 18,
+   "repos": 19,
    "stars": 344,
    "firstSeen": "2019-04-13",
    "top": [
@@ -36418,7 +36494,7 @@
   },
   "CVE-2025-52915": {
    "repos": 1,
-   "stars": 1036,
+   "stars": 1039,
    "firstSeen": "2023-12-05",
    "top": [
     "https://github.com/BlackSnufkin/BYOVD"
@@ -36782,7 +36858,7 @@
   },
   "CVE-2025-55182": {
    "repos": 459,
-   "stars": 2454,
+   "stars": 2453,
    "firstSeen": "2022-06-17",
    "top": [
     "https://github.com/assetnote/react2shell-scanner",
@@ -38080,7 +38156,7 @@
    "firstSeen": "2026-01-01",
    "top": [
     "https://github.com/MaxMnMl/zimbramail-CVE-2025-68645-poc",
-    "https://github.com/0xBlackash/CVE-2025-68645",
+    "https://github.com/achrafzaryouh/CVE-2025-68645",
     "https://github.com/HarisAidhin/Poc_CVE-2025-68645"
    ]
   },
@@ -38346,7 +38422,7 @@
   },
   "CVE-2025-7771": {
    "repos": 14,
-   "stars": 61,
+   "stars": 62,
    "firstSeen": "2025-08-31",
    "top": [
     "https://github.com/DeathShotXD/0xKern3lCrush",
@@ -38699,11 +38775,11 @@
   },
   "CVE-2026-0257": {
    "repos": 7,
-   "stars": 30,
+   "stars": 29,
    "firstSeen": "2026-05-29",
    "top": [
     "https://github.com/sfewer-r7/CVE-2026-0257",
-    "https://github.com/0xBlackash/CVE-2026-0257",
+    "https://github.com/achrafzaryouh/CVE-2026-0257",
     "https://github.com/tushargurav28/CVE-2026-0257"
    ]
   },
@@ -38724,6 +38800,15 @@
     "https://github.com/p3Nt3st3r-sTAr/CVE-2026-0300-POC",
     "https://github.com/matad0r-maghribi/CVE-2026-0300-PANOS",
     "https://github.com/qassam-315/PAN-OS-User-ID-Buffer-Overflow-PoC"
+   ]
+  },
+  "CVE-2026-0322": {
+   "repos": 2,
+   "stars": 0,
+   "firstSeen": "2026-10-15",
+   "top": [
+    "https://github.com/Ife-ella/CVE-vulnerability",
+    "https://github.com/joomo-enterprises/pan-os-cve-2026-0322"
    ]
   },
   "CVE-2026-0594": {
@@ -38786,7 +38871,7 @@
    "top": [
     "https://github.com/affix/CVE-2026-0770-PoC",
     "https://github.com/0xgh057r3c0n/CVE-2026-0770",
-    "https://github.com/0xBlackash/CVE-2026-0770"
+    "https://github.com/achrafzaryouh/CVE-2026-0770"
    ]
   },
   "CVE-2026-0776": {
@@ -38807,7 +38892,7 @@
   },
   "CVE-2026-0828": {
    "repos": 6,
-   "stars": 61,
+   "stars": 62,
    "firstSeen": "2025-10-15",
    "top": [
     "https://github.com/DeathShotXD/0xKern3lCrush",
@@ -38915,7 +39000,7 @@
    "top": [
     "https://github.com/Sable-Research/CVE-2026-101767-research",
     "https://github.com/seck19/CVE-2026-101767-POC",
-    "https://github.com/0xBlackash/CVE-2026-101767"
+    "https://github.com/achrafzaryouh/CVE-2026-101767"
    ]
   },
   "CVE-2026-102255": {
@@ -39006,6 +39091,15 @@
    "firstSeen": "2026-10-13",
    "top": [
     "https://github.com/D7EAD/CVE-2026-102827"
+   ]
+  },
+  "CVE-2026-102895": {
+   "repos": 2,
+   "stars": 0,
+   "firstSeen": "2026-11-14",
+   "top": [
+    "https://github.com/fixedbyreboot/CVE-2026-102895-POC",
+    "https://github.com/i2319900-netizen/dz10python"
    ]
   },
   "CVE-2026-103039": {
@@ -39103,7 +39197,7 @@
   },
   "CVE-2026-104748": {
    "repos": 2,
-   "stars": 3,
+   "stars": 4,
    "firstSeen": "2026-10-14",
    "top": [
     "https://github.com/joshuavanderpoll/CVE-2026-104748",
@@ -39143,7 +39237,7 @@
    "firstSeen": "2026-06-09",
    "top": [
     "https://github.com/watchtowrlabs/watchTowr-vs-Ivanti-Sentry-RCE-CVE-2026-10520-CVE-2026-10523",
-    "https://github.com/0xBlackash/CVE-2026-10520",
+    "https://github.com/achrafzaryouh/CVE-2026-10520",
     "https://github.com/error-inside/CVE-2026-10520"
    ]
   },
@@ -39197,7 +39291,7 @@
    "top": [
     "https://github.com/horizon3ai/CVE-2026-106173",
     "https://github.com/tc4dy/CVE-2026-106173-PoC-Exploit",
-    "https://github.com/0xBlackash/CVE-2026-106173"
+    "https://github.com/achrafzaryouh/CVE-2026-106173"
    ]
   },
   "CVE-2026-106378": {
@@ -39338,7 +39432,7 @@
   },
   "CVE-2026-10961": {
    "repos": 1,
-   "stars": 117,
+   "stars": 118,
    "firstSeen": "2026-10-20",
    "top": [
     "https://github.com/dinosn/php-cve-2026-10961x-lab-poc"
@@ -39346,7 +39440,7 @@
   },
   "CVE-2026-109618": {
    "repos": 796,
-   "stars": 1996,
+   "stars": 1997,
    "firstSeen": "2023-10-27",
    "top": [
     "https://github.com/ikow/php2shell-poc",
@@ -39356,7 +39450,7 @@
   },
   "CVE-2026-109619": {
    "repos": 33,
-   "stars": 155,
+   "stars": 157,
    "firstSeen": "2026-10-21",
    "top": [
     "https://github.com/aarsaputra/php2shell",
@@ -39440,7 +39534,7 @@
   },
   "CVE-2026-112477": {
    "repos": 3,
-   "stars": 50,
+   "stars": 52,
    "firstSeen": "2026-11-16",
    "top": [
     "https://github.com/Rust505/CVE-2026-112477",
@@ -39458,7 +39552,7 @@
   },
   "CVE-2026-112554": {
    "repos": 1,
-   "stars": 17,
+   "stars": 19,
    "firstSeen": "2026-11-23",
    "top": [
     "https://github.com/ecc521/CVE-2026-112554"
@@ -39466,7 +39560,7 @@
   },
   "CVE-2026-112611": {
    "repos": 5,
-   "stars": 117,
+   "stars": 118,
    "firstSeen": "2026-10-27",
    "top": [
     "https://github.com/Rust505/CVE-2026-112611",
@@ -39511,7 +39605,7 @@
    ]
   },
   "CVE-2026-112816": {
-   "repos": 3,
+   "repos": 4,
    "stars": 5,
    "firstSeen": "2026-10-31",
    "top": [
@@ -39550,7 +39644,7 @@
   },
   "CVE-2026-113915": {
    "repos": 1,
-   "stars": 27,
+   "stars": 28,
    "firstSeen": "2026-11-17",
    "top": [
     "https://github.com/andrd3v/CVE-2026-113915"
@@ -39609,16 +39703,17 @@
    "stars": 2,
    "firstSeen": "2026-06-08",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-11499"
+    "https://github.com/achrafzaryouh/CVE-2026-11499"
    ]
   },
   "CVE-2026-115252": {
-   "repos": 2,
+   "repos": 3,
    "stars": 0,
    "firstSeen": "2026-11-11",
    "top": [
     "https://github.com/Ghost-Bx1/cve-2026-115252-wordpress-php-injection-rce",
-    "https://github.com/evenomn/CVE-2026-115252"
+    "https://github.com/evenomn/CVE-2026-115252",
+    "https://github.com/SangSenimanWartefak/CVE-2026-115252"
    ]
   },
   "CVE-2026-11551": {
@@ -39666,6 +39761,15 @@
     "https://github.com/D7EAD/CVE-2026-116012"
    ]
   },
+  "CVE-2026-116331": {
+   "repos": 2,
+   "stars": 0,
+   "firstSeen": "2026-11-16",
+   "top": [
+    "https://github.com/notdenied/CVE-2026-116331-PoC",
+    "https://github.com/Hakchandara/CVE-2026-116331-PostgreSQL"
+   ]
+  },
   "CVE-2026-116366": {
    "repos": 1,
    "stars": 3,
@@ -39688,7 +39792,7 @@
    "firstSeen": "2026-06-10",
    "top": [
     "https://github.com/fevar54/CVE-2026-11645-Out-of-bounds-Read-Write",
-    "https://github.com/0xBlackash/CVE-2026-11645",
+    "https://github.com/achrafzaryouh/CVE-2026-11645",
     "https://github.com/emlinhax/CVE-2026-11645-poc"
    ]
   },
@@ -39720,7 +39824,7 @@
   },
   "CVE-2026-116779": {
    "repos": 7,
-   "stars": 70,
+   "stars": 71,
    "firstSeen": "2026-11-01",
    "top": [
     "https://github.com/DeathShotXD/SIP2Shell",
@@ -39753,6 +39857,14 @@
     "https://github.com/fixedbyreboot/CVE-2026-11800-POC",
     "https://github.com/federiconbaez/cortex9-keycloak-jwt-grant-alg-confusion-model",
     "https://github.com/sickwell/CVE-2026-11800"
+   ]
+  },
+  "CVE-2026-118148": {
+   "repos": 1,
+   "stars": 7,
+   "firstSeen": "2026-12-03",
+   "top": [
+    "https://github.com/Dannners/CVE-2026-118148_POC"
    ]
   },
   "CVE-2026-11834": {
@@ -39845,7 +39957,7 @@
   },
   "CVE-2026-119987": {
    "repos": 1,
-   "stars": 8,
+   "stars": 9,
    "firstSeen": "2026-11-12",
    "top": [
     "https://github.com/karollooool/CVE-2026-119987-writeup"
@@ -39894,6 +40006,14 @@
     "https://github.com/sw0rd1ight/CVE-2026-1207"
    ]
   },
+  "CVE-2026-120984": {
+   "repos": 1,
+   "stars": 2,
+   "firstSeen": "2026-11-18",
+   "top": [
+    "https://github.com/youssefmohamed552/KeyCloak-CVE-2026-120984-poc"
+   ]
+  },
   "CVE-2026-1210": {
    "repos": 2,
    "stars": 0,
@@ -39928,7 +40048,7 @@
    "firstSeen": "2026-11-11",
    "top": [
     "https://github.com/tc4dy/CVE-2026-121529-Toolkit",
-    "https://github.com/0xBlackash/CVE-2026-121529",
+    "https://github.com/achrafzaryouh/CVE-2026-121529",
     "https://github.com/googlesky/CVE-2026-121529"
    ]
   },
@@ -39959,8 +40079,8 @@
    ]
   },
   "CVE-2026-123007": {
-   "repos": 40,
-   "stars": 318,
+   "repos": 41,
+   "stars": 322,
    "firstSeen": "2026-11-18",
    "top": [
     "https://github.com/sfewer-r7/CVE-2026-123007",
@@ -39985,7 +40105,7 @@
    "top": [
     "https://github.com/gabrielunknown/CVE-2026-123158_SSHole",
     "https://github.com/Maalfer/CVE-2026-123158",
-    "https://github.com/gotr00t0day/CVE-2026-123158"
+    "https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit"
    ]
   },
   "CVE-2026-123210": {
@@ -40045,7 +40165,7 @@
   },
   "CVE-2026-123903": {
    "repos": 2,
-   "stars": 28,
+   "stars": 29,
    "firstSeen": "2026-11-24",
    "top": [
     "https://github.com/dinosn/CVE-2026-123903",
@@ -40079,14 +40199,24 @@
     "https://github.com/aminaljabre77-collab/outlook-ntlm-leak-investigation"
    ]
   },
+  "CVE-2026-124827": {
+   "repos": 7,
+   "stars": 32,
+   "firstSeen": "2026-12-02",
+   "top": [
+    "https://github.com/joshuavanderpoll/CVE-2026-124827",
+    "https://github.com/kaizensecurity/CVE-2026-124827",
+    "https://github.com/Christbowel/CVE-2026-124827-POC"
+   ]
+  },
   "CVE-2026-125350": {
-   "repos": 5,
+   "repos": 6,
    "stars": 5,
    "firstSeen": "2026-11-10",
    "top": [
     "https://github.com/Frostmoon39206/CVE-2026-125350-PoC",
     "https://github.com/TJT001/CVE-2026-125350-PoC",
-    "https://github.com/0xBlackash/CVE-2026-125350"
+    "https://github.com/achrafzaryouh/CVE-2026-125350"
    ]
   },
   "CVE-2026-125396": {
@@ -40100,13 +40230,13 @@
    ]
   },
   "CVE-2026-125812": {
-   "repos": 3,
-   "stars": 11,
+   "repos": 5,
+   "stars": 13,
    "firstSeen": "2026-11-25",
    "top": [
     "https://github.com/joshuavanderpoll/CVE-2026-125812",
     "https://github.com/dinosn/cve-2026-125812-poc",
-    "https://github.com/foxcornlab/wp-rocket-scanner"
+    "https://github.com/kurumisanz/CVE-2026-125812"
    ]
   },
   "CVE-2026-126170": {
@@ -40136,7 +40266,17 @@
    "top": [
     "https://github.com/tani2shell/phpaftershell-lab",
     "https://github.com/bimajunestifa/phpAfterShell",
-    "https://github.com/0xBlackash/CVE-2026-126714"
+    "https://github.com/achrafzaryouh/CVE-2026-126714"
+   ]
+  },
+  "CVE-2026-127148": {
+   "repos": 3,
+   "stars": 5,
+   "firstSeen": "2026-12-01",
+   "top": [
+    "https://github.com/dinosn/cve-2026-127148-poc",
+    "https://github.com/Christbowel/CVE-2026-127148-POC",
+    "https://github.com/achrafzaryouh/CVE-2026-127148"
    ]
   },
   "CVE-2026-12793": {
@@ -40329,7 +40469,7 @@
   },
   "CVE-2026-131914": {
    "repos": 5,
-   "stars": 8,
+   "stars": 9,
    "firstSeen": "2026-11-19",
    "top": [
     "https://github.com/dinosn/cve-2026-131914-poc",
@@ -40394,6 +40534,14 @@
     "https://github.com/Rayaauy/CVE-2026-133336"
    ]
   },
+  "CVE-2026-133347": {
+   "repos": 1,
+   "stars": 3,
+   "firstSeen": "2026-12-03",
+   "top": [
+    "https://github.com/joshuavanderpoll/CVE-2026-133347"
+   ]
+  },
   "CVE-2026-133430": {
    "repos": 2,
    "stars": 0,
@@ -40401,6 +40549,15 @@
    "top": [
     "https://github.com/googlesky/CVE-2026-133430",
     "https://github.com/cveForge/CVE-2026-133430"
+   ]
+  },
+  "CVE-2026-133469": {
+   "repos": 2,
+   "stars": 2,
+   "firstSeen": "2026-11-23",
+   "top": [
+    "https://github.com/alpha-bet-404/CVE-2026-133469-Exploit",
+    "https://github.com/googlesky/CVE-2026-133469"
    ]
   },
   "CVE-2026-133528": {
@@ -40477,18 +40634,18 @@
    ]
   },
   "CVE-2026-134815": {
-   "repos": 3,
-   "stars": 4,
-   "firstSeen": "2026-11-23",
+   "repos": 4,
+   "stars": 10,
+   "firstSeen": "2026-11-15",
    "top": [
+    "https://github.com/al4n4n/achilles-heel",
     "https://github.com/tc4dy/CVE-2026-134815-PoC-Exploit",
-    "https://github.com/googlesky/CVE-2026-134815",
-    "https://github.com/cveForge/CVE-2026-134815"
+    "https://github.com/googlesky/CVE-2026-134815"
    ]
   },
   "CVE-2026-134827": {
    "repos": 2,
-   "stars": 0,
+   "stars": 1,
    "firstSeen": "2026-11-23",
    "top": [
     "https://github.com/googlesky/CVE-2026-134827",
@@ -40666,6 +40823,16 @@
     "https://github.com/katranSefa/CVE-2026-13714"
    ]
   },
+  "CVE-2026-137330": {
+   "repos": 3,
+   "stars": 4,
+   "firstSeen": "2026-12-03",
+   "top": [
+    "https://github.com/Christbowel/CVE-2026-137330-POC",
+    "https://github.com/zepilintraleet/CVE-2026-137330",
+    "https://github.com/evenomn/CVE-2026-137330"
+   ]
+  },
   "CVE-2026-13768": {
    "repos": 2,
    "stars": 2,
@@ -40673,6 +40840,24 @@
    "top": [
     "https://github.com/J4ck3LSyN-Gen2/CVE-2026-13768",
     "https://github.com/MichaelAdamGroberman/CVE-2026-13768"
+   ]
+  },
+  "CVE-2026-138378": {
+   "repos": 1,
+   "stars": 2,
+   "firstSeen": "2026-11-30",
+   "top": [
+    "https://github.com/muba76ma/CVE-2026-138378-react-native-pure-jwt"
+   ]
+  },
+  "CVE-2026-139281": {
+   "repos": 4,
+   "stars": 0,
+   "firstSeen": "2026-12-04",
+   "top": [
+    "https://github.com/techdevfun/fraggate",
+    "https://github.com/Quaerendir/cve-2026-139281-99362-netfs-audit",
+    "https://github.com/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust"
    ]
   },
   "CVE-2026-1405": {
@@ -40794,7 +40979,7 @@
   },
   "CVE-2026-1529": {
    "repos": 3,
-   "stars": 5,
+   "stars": 6,
    "firstSeen": "2026-02-11",
    "top": [
     "https://github.com/0x240x23elu/CVE-2026-1529",
@@ -40818,7 +41003,7 @@
    "top": [
     "https://github.com/remmons-r7/rapid7-CVE-2026-15409",
     "https://github.com/tc4dy/CVE-2026-15409-15410-Framework",
-    "https://github.com/0xBlackash/CVE-2026-15409"
+    "https://github.com/achrafzaryouh/CVE-2026-15409"
    ]
   },
   "CVE-2026-15430": {
@@ -41228,7 +41413,7 @@
    "firstSeen": "2026-03-28",
    "top": [
     "https://github.com/CyberAuth/CVE-2026-20079",
-    "https://github.com/0xBlackash/CVE-2026-20079",
+    "https://github.com/achrafzaryouh/CVE-2026-20079",
     "https://github.com/DiegoArias008/CVE-2026-20079-checker"
    ]
   },
@@ -41285,7 +41470,7 @@
    "stars": 4,
    "firstSeen": "2026-06-06",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-20245",
+    "https://github.com/achrafzaryouh/CVE-2026-20245",
     "https://github.com/HORKimhab/CVE-2026-20245",
     "https://github.com/fevar54/CVE-2026-20245---Cisco-SD-WAN-Privilege-Escalation-Exploit"
    ]
@@ -41304,7 +41489,7 @@
    "firstSeen": "2026-06-12",
    "top": [
     "https://github.com/watchtowrlabs/watchTowr-vs-Splunk-CVE-2026-20253",
-    "https://github.com/0xBlackash/CVE-2026-20253",
+    "https://github.com/achrafzaryouh/CVE-2026-20253",
     "https://github.com/HORKimhab/CVE-2026-20253"
    ]
   },
@@ -41326,12 +41511,13 @@
    ]
   },
   "CVE-2026-20637": {
-   "repos": 2,
+   "repos": 3,
    "stars": 59,
    "firstSeen": "2026-01-13",
    "top": [
     "https://github.com/0xjohnnydev/CVE-2026-20637-AppleSEPKeyStore-UAF",
-    "https://github.com/enfilade-labs/CVE-2026-20637-AppleSEPKeyStore-UAF"
+    "https://github.com/enfilade-labs/CVE-2026-20637-AppleSEPKeyStore-UAF",
+    "https://github.com/carlosmenezes0209-rgb/CVE-2026-20637"
    ]
   },
   "CVE-2026-20643": {
@@ -41390,7 +41576,7 @@
   },
   "CVE-2026-20817": {
    "repos": 2,
-   "stars": 133,
+   "stars": 134,
    "firstSeen": "2026-02-18",
    "top": [
     "https://github.com/oxfemale/CVE-2026-20817",
@@ -41428,7 +41614,7 @@
   },
   "CVE-2026-20980": {
    "repos": 1,
-   "stars": 57,
+   "stars": 56,
    "firstSeen": "2026-06-01",
    "top": [
     "https://github.com/Vikramaditya015/samsung-android-lpe"
@@ -41453,7 +41639,7 @@
   },
   "CVE-2026-21155": {
    "repos": 2,
-   "stars": 61,
+   "stars": 63,
    "firstSeen": "2026-11-07",
    "top": [
     "https://github.com/UnsignedChad/CVE-2026-21155-SVE-2026-3546",
@@ -41524,6 +41710,14 @@
     "https://github.com/MarcusProgram/CVE-2026-21589"
    ]
   },
+  "CVE-2026-21606": {
+   "repos": 1,
+   "stars": 10,
+   "firstSeen": "2026-11-25",
+   "top": [
+    "https://github.com/dinosn/CVE-2026-21606"
+   ]
+  },
   "CVE-2026-21627": {
    "repos": 2,
    "stars": 0,
@@ -41538,7 +41732,7 @@
    "stars": 18,
    "firstSeen": "2026-03-27",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-21643",
+    "https://github.com/achrafzaryouh/CVE-2026-21643",
     "https://github.com/alirezac0/CVE-2026-21643"
    ]
   },
@@ -41637,7 +41831,7 @@
    "firstSeen": "2026-01-12",
    "top": [
     "https://github.com/Ashifcoder/CVE-2026-22241",
-    "https://github.com/0xBlackash/CVE-2026-22241",
+    "https://github.com/achrafzaryouh/CVE-2026-22241",
     "https://github.com/CVEs-Labs/CVE-2026-22241"
    ]
   },
@@ -41656,7 +41850,7 @@
    "firstSeen": "2026-03-22",
    "top": [
     "https://github.com/ThePotatoOfDoom/CVE-2026-22557-PoC",
-    "https://github.com/0xBlackash/CVE-2026-22557",
+    "https://github.com/achrafzaryouh/CVE-2026-22557",
     "https://github.com/BishopFox/CVE-2026-22557-check"
    ]
   },
@@ -41789,7 +41983,7 @@
   },
   "CVE-2026-23479": {
    "repos": 4,
-   "stars": 1,
+   "stars": 2,
    "firstSeen": "2026-06-04",
    "top": [
     "https://github.com/HackSpeak/CVE-2026-23479",
@@ -42008,7 +42202,7 @@
   },
   "CVE-2026-24332": {
    "repos": 2,
-   "stars": 2,
+   "stars": 3,
    "firstSeen": "2026-05-06",
    "top": [
     "https://github.com/0cqb/CVE-2026-24332",
@@ -42071,7 +42265,7 @@
    ]
   },
   "CVE-2026-24858": {
-   "repos": 5,
+   "repos": 6,
    "stars": 9,
    "firstSeen": "2026-01-28",
    "top": [
@@ -42086,7 +42280,7 @@
    "firstSeen": "2026-02-09",
    "top": [
     "https://github.com/otakuliu/Expression-Sandbox-Escape-Simulation-Lab",
-    "https://github.com/0xBlackash/CVE-2026-25049"
+    "https://github.com/achrafzaryouh/CVE-2026-25049"
    ]
   },
   "CVE-2026-25050": {
@@ -42119,7 +42313,7 @@
    "firstSeen": "2026-06-10",
    "top": [
     "https://github.com/HORKimhab/CVE-2026-25089",
-    "https://github.com/0xBlackash/CVE-2026-25089"
+    "https://github.com/achrafzaryouh/CVE-2026-25089"
    ]
   },
   "CVE-2026-25177": {
@@ -42141,7 +42335,7 @@
   },
   "CVE-2026-25243": {
    "repos": 3,
-   "stars": 14,
+   "stars": 15,
    "firstSeen": "2026-06-13",
    "top": [
     "https://github.com/dinosn/CVE-2026-25243",
@@ -42161,7 +42355,7 @@
   },
   "CVE-2026-25262": {
    "repos": 3,
-   "stars": 38,
+   "stars": 39,
    "firstSeen": "2026-07-08",
    "top": [
     "https://github.com/shurikgo/cve-2026-25262-sm8450-research",
@@ -42218,7 +42412,7 @@
    "top": [
     "https://github.com/hakaioffsec/CVE-2026-25769",
     "https://github.com/Samres27/CVE-2026-25769---CVE-2026-25770",
-    "https://github.com/0xBlackash/CVE-2026-25769"
+    "https://github.com/achrafzaryouh/CVE-2026-25769"
    ]
   },
   "CVE-2026-2586": {
@@ -42343,7 +42537,7 @@
   },
   "CVE-2026-2636": {
    "repos": 2,
-   "stars": 16,
+   "stars": 17,
    "firstSeen": "2026-02-26",
    "top": [
     "https://github.com/oxfemale/CVE-2026-2636_PoC",
@@ -42375,7 +42569,7 @@
    "firstSeen": "2026-03-25",
    "top": [
     "https://github.com/watchtowrlabs/watchTowr-vs-Progress-ShareFile-CVE-2026-2699",
-    "https://github.com/0xBlackash/CVE-2026-2699"
+    "https://github.com/achrafzaryouh/CVE-2026-2699"
    ]
   },
   "CVE-2026-27280": {
@@ -42489,7 +42683,7 @@
    "stars": 3,
    "firstSeen": "2026-03-30",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-27876",
+    "https://github.com/achrafzaryouh/CVE-2026-27876",
     "https://github.com/atiilla/CVE-2026-27876"
    ]
   },
@@ -42618,6 +42812,14 @@
    "firstSeen": "2026-07-05",
    "top": [
     "https://github.com/speedyfriend433/CVE-2026-28867-PoC"
+   ]
+  },
+  "CVE-2026-28912": {
+   "repos": 1,
+   "stars": 2,
+   "firstSeen": "2026-09-28",
+   "top": [
+    "https://github.com/jvidhan/cve-2026-28912"
    ]
   },
   "CVE-2026-28956": {
@@ -42839,7 +43041,7 @@
   },
   "CVE-2026-31431": {
    "repos": 328,
-   "stars": 4090,
+   "stars": 4091,
    "firstSeen": "2026-03-08",
    "top": [
     "https://github.com/theori-io/copy-fail-CVE-2026-31431",
@@ -42852,7 +43054,7 @@
    "stars": 8,
    "firstSeen": "2026-05-19",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-31635",
+    "https://github.com/achrafzaryouh/CVE-2026-31635",
     "https://github.com/0xFuffM3/CVE-2026-31635-DirtyDecrypt",
     "https://github.com/Koshmare-Blossom/DirtyDecrypt-go"
    ]
@@ -43059,8 +43261,8 @@
    ]
   },
   "CVE-2026-33017": {
-   "repos": 28,
-   "stars": 12,
+   "repos": 29,
+   "stars": 13,
    "firstSeen": "2026-03-21",
    "top": [
     "https://github.com/EQSTLab/CVE-2026-33017",
@@ -43124,7 +43326,7 @@
   },
   "CVE-2026-33439": {
    "repos": 11,
-   "stars": 12,
+   "stars": 13,
    "firstSeen": "2026-04-27",
    "top": [
     "https://github.com/TheMalwareGuardian/CVE-2026-33439",
@@ -43185,7 +43387,7 @@
   },
   "CVE-2026-33824": {
    "repos": 2,
-   "stars": 6,
+   "stars": 5,
    "firstSeen": "2026-04-21",
    "top": [
     "https://github.com/EpSiLoNPoInTOrI/IKEV2-POC",
@@ -43198,7 +43400,7 @@
    "firstSeen": "2026-04-17",
    "top": [
     "https://github.com/Letlaka/redsun-bluehammer-undefend-detection-pack",
-    "https://github.com/0xBlackash/CVE-2026-33825",
+    "https://github.com/achrafzaryouh/CVE-2026-33825",
     "https://github.com/Joe1sn/CVE-2026-33825"
    ]
   },
@@ -43243,7 +43445,7 @@
    "stars": 0,
    "firstSeen": "2026-04-03",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-34156",
+    "https://github.com/achrafzaryouh/CVE-2026-34156",
     "https://github.com/Dhananjayasj/CVE-2026-34156-NocoBase-Sandbox-Escape-via-Workflow-Execution-Vulnerability-"
    ]
   },
@@ -43303,7 +43505,7 @@
   },
   "CVE-2026-34473": {
    "repos": 1,
-   "stars": 2,
+   "stars": 3,
    "firstSeen": "2026-05-16",
    "top": [
     "https://github.com/minanagehsalalma/cve-2026-34473-unauthenticated-dos-zte-routers"
@@ -43379,7 +43581,7 @@
    "firstSeen": "2026-06-12",
    "top": [
     "https://github.com/HORKimhab/CVE-2026-35273",
-    "https://github.com/0xBlackash/CVE-2026-35273",
+    "https://github.com/achrafzaryouh/CVE-2026-35273",
     "https://github.com/12hrformat/CVE-2026-35273-POC"
    ]
   },
@@ -43403,7 +43605,7 @@
   },
   "CVE-2026-3609": {
    "repos": 2,
-   "stars": 1036,
+   "stars": 1039,
    "firstSeen": "2023-12-05",
    "top": [
     "https://github.com/BlackSnufkin/BYOVD",
@@ -43445,7 +43647,7 @@
   },
   "CVE-2026-36425": {
    "repos": 2,
-   "stars": 31,
+   "stars": 32,
    "firstSeen": "2026-06-17",
    "top": [
     "https://github.com/redteamfortress/CVE-2026-36425",
@@ -43575,7 +43777,7 @@
   },
   "CVE-2026-3888": {
    "repos": 8,
-   "stars": 19,
+   "stars": 18,
    "firstSeen": "2026-03-18",
    "top": [
     "https://github.com/TheCyberGeek/CVE-2026-3888-snap-confine-systemd-tmpfiles-LPE",
@@ -43659,7 +43861,7 @@
    "stars": 0,
    "firstSeen": "2026-04-23",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-39813",
+    "https://github.com/achrafzaryouh/CVE-2026-39813",
     "https://github.com/HORKimhab/CVE-2026-39813"
    ]
   },
@@ -43744,7 +43946,7 @@
    "stars": 0,
    "firstSeen": "2026-04-12",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-40175",
+    "https://github.com/achrafzaryouh/CVE-2026-40175",
     "https://github.com/surri/audit-axios",
     "https://github.com/LeeKangHyun/axios-security-guide"
    ]
@@ -43804,12 +44006,12 @@
   },
   "CVE-2026-40369": {
    "repos": 6,
-   "stars": 296,
+   "stars": 297,
    "firstSeen": "2026-05-13",
    "top": [
     "https://github.com/orinimron123/CVE-2026-40369-EXPLOIT",
     "https://github.com/piffd0s/ntoskrnl-metadata",
-    "https://github.com/0xBlackash/CVE-2026-40369"
+    "https://github.com/achrafzaryouh/CVE-2026-40369"
    ]
   },
   "CVE-2026-40487": {
@@ -43844,7 +44046,7 @@
    "top": [
     "https://github.com/0xABCD01/CVE-2026-41089",
     "https://github.com/ADScanPro/CVE-2026-41089-LongLogon",
-    "https://github.com/0xBlackash/CVE-2026-41089"
+    "https://github.com/achrafzaryouh/CVE-2026-41089"
    ]
   },
   "CVE-2026-41091": {
@@ -43852,7 +44054,7 @@
    "stars": 13,
    "firstSeen": "2026-05-21",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-41091",
+    "https://github.com/achrafzaryouh/CVE-2026-41091",
     "https://github.com/tc4dy/CVE-2026-41091-PoC-Exploit",
     "https://github.com/s4m98/RedSun-"
    ]
@@ -43901,7 +44103,7 @@
    "top": [
     "https://github.com/Vozec/CVE-2026-41651",
     "https://github.com/baph00met/CVE-2026-41651",
-    "https://github.com/0xBlackash/CVE-2026-41651"
+    "https://github.com/achrafzaryouh/CVE-2026-41651"
    ]
   },
   "CVE-2026-41900": {
@@ -43947,7 +44149,7 @@
    "top": [
     "https://github.com/ridhinva/litellm-sqli-scanner",
     "https://github.com/imjdl/CVE-2026-42208_lab",
-    "https://github.com/0xBlackash/CVE-2026-42208"
+    "https://github.com/achrafzaryouh/CVE-2026-42208"
    ]
   },
   "CVE-2026-42271": {
@@ -43965,7 +44167,7 @@
    "firstSeen": "2026-06-19",
    "top": [
     "https://github.com/v4ltonn/CVE-2026-42530",
-    "https://github.com/0xBlackash/CVE-2026-42530",
+    "https://github.com/achrafzaryouh/CVE-2026-42530",
     "https://github.com/HORKimhab/CVE-2026-42530"
    ]
   },
@@ -44059,7 +44261,7 @@
   },
   "CVE-2026-42980": {
    "repos": 1,
-   "stars": 152,
+   "stars": 153,
    "firstSeen": "2026-07-07",
    "top": [
     "https://github.com/G4sp4rCS/CVE-2026-42980-POC"
@@ -44075,13 +44277,13 @@
    ]
   },
   "CVE-2026-43284": {
-   "repos": 50,
-   "stars": 85,
+   "repos": 51,
+   "stars": 88,
    "firstSeen": "2026-05-08",
    "top": [
     "https://github.com/ankitrawatgit/DirtyFrag-Android-Root-Jailbreak",
     "https://github.com/linnemanlabs/dirtyfrag-arm64",
-    "https://github.com/0xBlackash/CVE-2026-43284"
+    "https://github.com/achrafzaryouh/CVE-2026-43284"
    ]
   },
   "CVE-2026-4342": {
@@ -44097,14 +44299,14 @@
    "stars": 2,
    "firstSeen": "2026-05-20",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-43494",
+    "https://github.com/achrafzaryouh/CVE-2026-43494",
     "https://github.com/jayhutajulu1/CVE-2026-43494-PinTheft-PoC",
     "https://github.com/Koshmare-Blossom/PinTheft-asm"
    ]
   },
   "CVE-2026-43499": {
-   "repos": 211,
-   "stars": 1702,
+   "repos": 216,
+   "stars": 1717,
    "firstSeen": "2026-06-27",
    "top": [
     "https://github.com/BuSung-dev/Root-My-Galaxy",
@@ -44135,7 +44337,7 @@
    "stars": 41,
    "firstSeen": "2026-06-25",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-43503",
+    "https://github.com/achrafzaryouh/CVE-2026-43503",
     "https://github.com/entra1337/DirtyClone",
     "https://github.com/mooder1/dirtyclone-CVE-2026-43503"
    ]
@@ -44203,7 +44405,7 @@
    "firstSeen": "2026-09-21",
    "top": [
     "https://github.com/Malwation/CVE-2026-43786",
-    "https://github.com/0xBlackash/CVE-2026-43786"
+    "https://github.com/achrafzaryouh/CVE-2026-43786"
    ]
   },
   "CVE-2026-43805": {
@@ -44308,7 +44510,7 @@
    "firstSeen": "2026-06-05",
    "top": [
     "https://github.com/TheCyberGeek/CVE-2026-4480-PoC",
-    "https://github.com/0xBlackash/CVE-2026-4480",
+    "https://github.com/achrafzaryouh/CVE-2026-4480",
     "https://github.com/saitoken241/CVE-2026-4480-POC"
    ]
   },
@@ -44391,7 +44593,7 @@
    "stars": 1,
    "firstSeen": "2026-06-11",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-45447",
+    "https://github.com/achrafzaryouh/CVE-2026-45447",
     "https://github.com/HORKimhab/CVE-2026-45447"
    ]
   },
@@ -44405,12 +44607,12 @@
   },
   "CVE-2026-45585": {
    "repos": 7,
-   "stars": 6,
+   "stars": 7,
    "firstSeen": "2026-05-20",
    "top": [
     "https://github.com/andrei-majer/bitlocker-hardening",
     "https://github.com/everest90909/YellowKey-WinRE-Remediation",
-    "https://github.com/0xBlackash/CVE-2026-45585"
+    "https://github.com/achrafzaryouh/CVE-2026-45585"
    ]
   },
   "CVE-2026-45746": {
@@ -44427,7 +44629,7 @@
    "firstSeen": "2026-05-20",
    "top": [
     "https://github.com/fevar54/FULL-ANALYSIS---CVE-2026-45829-ChromaDB-",
-    "https://github.com/0xBlackash/CVE-2026-45829"
+    "https://github.com/achrafzaryouh/CVE-2026-45829"
    ]
   },
   "CVE-2026-46215": {
@@ -44445,7 +44647,7 @@
    "stars": 22,
    "firstSeen": "2026-07-04",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-46242",
+    "https://github.com/achrafzaryouh/CVE-2026-46242",
     "https://github.com/Baba01hacker666/CVE-2026-46242",
     "https://github.com/SaithFranklinB/ScannerBadEpoll"
    ]
@@ -44465,7 +44667,7 @@
    "stars": 16,
    "firstSeen": "2026-05-14",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-46300",
+    "https://github.com/achrafzaryouh/CVE-2026-46300",
     "https://github.com/MadExploits/CVE-2026-46300",
     "https://github.com/HORKimhab/CVE-2026-46300"
    ]
@@ -44480,12 +44682,12 @@
    ]
   },
   "CVE-2026-46331": {
-   "repos": 13,
+   "repos": 14,
    "stars": 148,
    "firstSeen": "2026-06-17",
    "top": [
     "https://github.com/sgkdev/packet_edit_meme",
-    "https://github.com/0xBlackash/CVE-2026-46331",
+    "https://github.com/achrafzaryouh/CVE-2026-46331",
     "https://github.com/rjt-gupta/page-cache-corruption-lpes"
    ]
   },
@@ -44494,7 +44696,7 @@
    "stars": 43,
    "firstSeen": "2026-05-16",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-46333",
+    "https://github.com/achrafzaryouh/CVE-2026-46333",
     "https://github.com/KaraZajac/CHARON",
     "https://github.com/studiogangster/CVE-2026-46333"
    ]
@@ -44512,7 +44714,7 @@
    "stars": 1,
    "firstSeen": "2026-06-29",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-46817",
+    "https://github.com/achrafzaryouh/CVE-2026-46817",
     "https://github.com/HORKimhab/CVE-2026-46817"
    ]
   },
@@ -44572,7 +44774,7 @@
    "stars": 5,
    "firstSeen": "2026-06-21",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-47729"
+    "https://github.com/achrafzaryouh/CVE-2026-47729"
    ]
   },
   "CVE-2026-47884": {
@@ -44729,7 +44931,7 @@
   },
   "CVE-2026-48907": {
    "repos": 23,
-   "stars": 64,
+   "stars": 65,
    "firstSeen": "2026-06-11",
    "top": [
     "https://github.com/gh1mau/masta-cve-2026-48907",
@@ -44744,7 +44946,7 @@
    "top": [
     "https://github.com/papageo75/CVE-2026-48908-PoC",
     "https://github.com/Jenderal92/CVE-2026-48908",
-    "https://github.com/0xBlackash/CVE-2026-48908"
+    "https://github.com/achrafzaryouh/CVE-2026-48908"
    ]
   },
   "CVE-2026-48909": {
@@ -44767,7 +44969,7 @@
    ]
   },
   "CVE-2026-49049": {
-   "repos": 7,
+   "repos": 8,
    "stars": 4,
    "firstSeen": "2026-07-04",
    "top": [
@@ -44858,12 +45060,21 @@
   },
   "CVE-2026-49881": {
    "repos": 4,
-   "stars": 570,
+   "stars": 573,
    "firstSeen": "2026-07-23",
    "top": [
     "https://github.com/LSPosed/LSPromise",
     "https://github.com/Supersonic/TLPE",
     "https://github.com/Lewason/mhl-off-hook-writeup"
+   ]
+  },
+  "CVE-2026-49943": {
+   "repos": 2,
+   "stars": 0,
+   "firstSeen": "2026-06-03",
+   "top": [
+    "https://github.com/cxwx/CVE-2026-49943-PoC",
+    "https://github.com/joomo-enterprises/bird"
    ]
   },
   "CVE-2026-49952": {
@@ -44924,7 +45135,7 @@
   },
   "CVE-2026-50416": {
    "repos": 1,
-   "stars": 48,
+   "stars": 49,
    "firstSeen": "2026-07-17",
    "top": [
     "https://github.com/karollooool/CVE-2026-50416-writeup-and-poc"
@@ -44945,7 +45156,7 @@
    "stars": 10,
    "firstSeen": "2026-06-10",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-50656",
+    "https://github.com/achrafzaryouh/CVE-2026-50656",
     "https://github.com/g0thamRabb1t/CVE-2026-50656-rogueplanet-validation",
     "https://github.com/eh-amish/Windows-Defender-Security-Auditor-CVE-2026-50656-"
    ]
@@ -44964,7 +45175,7 @@
    "firstSeen": "2026-06-08",
    "top": [
     "https://github.com/watchtowrlabs/watchTowr-vs-Check-Point-CVE-2026-50751",
-    "https://github.com/0xBlackash/CVE-2026-50751",
+    "https://github.com/achrafzaryouh/CVE-2026-50751",
     "https://github.com/WadesWeaponShed/CVE-2026-50751-Mitigation-Scripts"
    ]
   },
@@ -45096,7 +45307,7 @@
    "firstSeen": "2026-07-07",
    "top": [
     "https://github.com/Aoripus-LTD/Januscape-Hotfix",
-    "https://github.com/0xBlackash/CVE-2026-53359",
+    "https://github.com/achrafzaryouh/CVE-2026-53359",
     "https://github.com/chuzhongyun/CVE-2026-53359-Kernel-Fix"
    ]
   },
@@ -45186,7 +45397,7 @@
    "firstSeen": "2026-07-28",
    "top": [
     "https://github.com/tc4dy/CVE-2026-53921-PoC-Exploit",
-    "https://github.com/0xBlackash/CVE-2026-53921"
+    "https://github.com/achrafzaryouh/CVE-2026-53921"
    ]
   },
   "CVE-2026-54121": {
@@ -45262,7 +45473,7 @@
   },
   "CVE-2026-55040": {
    "repos": 5,
-   "stars": 60,
+   "stars": 61,
    "firstSeen": "2026-07-28",
    "top": [
     "https://github.com/sfewer-r7/CVE-2026-55040",
@@ -45284,7 +45495,7 @@
    "stars": 10,
    "firstSeen": "2026-06-23",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-55200",
+    "https://github.com/achrafzaryouh/CVE-2026-55200",
     "https://github.com/xd20111/CVE-2026-55200",
     "https://github.com/kaleth4/CVE-2026-55200"
    ]
@@ -45477,7 +45688,7 @@
    "stars": 3,
    "firstSeen": "2026-06-30",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-58138",
+    "https://github.com/achrafzaryouh/CVE-2026-58138",
     "https://github.com/Ch4120N/CVE-2026-58138",
     "https://github.com/BiiTts/CVE-2026-58138-Conductor-Unauth-RCE"
    ]
@@ -45579,7 +45790,7 @@
   },
   "CVE-2026-59310": {
    "repos": 5,
-   "stars": 52,
+   "stars": 53,
    "firstSeen": "2026-08-17",
    "top": [
     "https://github.com/chu0119/vc-strike",
@@ -45629,7 +45840,7 @@
    "firstSeen": "2026-07-29",
    "top": [
     "https://github.com/imbas007/CVE-2026-60004-POC",
-    "https://github.com/0xBlackash/CVE-2026-60004",
+    "https://github.com/achrafzaryouh/CVE-2026-60004",
     "https://github.com/HORKimhab/CVE-2026-60004"
    ]
   },
@@ -45650,7 +45861,7 @@
    "top": [
     "https://github.com/imbas007/POC-CVE-2026-60206",
     "https://github.com/tc4dy/CVE-2026-60206-PoC-Exploit",
-    "https://github.com/0xBlackash/CVE-2026-60206"
+    "https://github.com/achrafzaryouh/CVE-2026-60206"
    ]
   },
   "CVE-2026-6043": {
@@ -45663,7 +45874,7 @@
   },
   "CVE-2026-61500": {
    "repos": 2,
-   "stars": 0,
+   "stars": 1,
    "firstSeen": "2026-09-26",
    "top": [
     "https://github.com/aramosf/CVE-2026-61500",
@@ -45700,7 +45911,7 @@
   },
   "CVE-2026-62735": {
    "repos": 3,
-   "stars": 42,
+   "stars": 44,
    "firstSeen": "2026-08-25",
    "top": [
     "https://github.com/nhh9905/CVE-2026-62735",
@@ -45739,7 +45950,7 @@
   },
   "CVE-2026-63030": {
    "repos": 76,
-   "stars": 811,
+   "stars": 812,
    "firstSeen": "2026-07-17",
    "top": [
     "https://github.com/Icex0/wp2shell-poc",
@@ -45749,7 +45960,7 @@
   },
   "CVE-2026-6307": {
    "repos": 2,
-   "stars": 67,
+   "stars": 68,
    "firstSeen": "2026-07-01",
    "top": [
     "https://github.com/0xsha/CVE-2026-6307",
@@ -45825,7 +46036,7 @@
    "top": [
     "https://github.com/HackSpeak/CVE-2026-64531",
     "https://github.com/mahfuzreham/OVSwrap-CVE-2026-64531-Mitigation-Tool",
-    "https://github.com/0xBlackash/CVE-2026-64531"
+    "https://github.com/achrafzaryouh/CVE-2026-64531"
    ]
   },
   "CVE-2026-64560": {
@@ -45860,7 +46071,7 @@
   },
   "CVE-2026-6460": {
    "repos": 3,
-   "stars": 19,
+   "stars": 20,
    "firstSeen": "2026-11-13",
    "top": [
     "https://github.com/gabrielunknown/CVE-2026-6460_PostgreSQL_RCE",
@@ -45873,14 +46084,14 @@
    "stars": 23,
    "firstSeen": "2026-07-22",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-64600",
+    "https://github.com/achrafzaryouh/CVE-2026-64600",
     "https://github.com/Debajyoti0-0/CVE-2026-64600",
     "https://github.com/litosmartin/CVE-2026-64600-Refluxfs-PoC"
    ]
   },
   "CVE-2026-64638": {
    "repos": 28,
-   "stars": 129,
+   "stars": 130,
    "firstSeen": "2026-08-07",
    "top": [
     "https://github.com/Boreas37/CVE-2026-64638-PoC-XSS2Shell-",
@@ -45893,7 +46104,7 @@
    "stars": 2,
    "firstSeen": "2026-09-05",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-6471",
+    "https://github.com/achrafzaryouh/CVE-2026-6471",
     "https://github.com/Mahgal/pg-patch-check",
     "https://github.com/goldendivider/cve-2026-6471-postgres-logical-decoding-dlopen"
    ]
@@ -46015,6 +46226,14 @@
     "https://github.com/0xsha/KindaRails2Shell"
    ]
   },
+  "CVE-2026-66373": {
+   "repos": 1,
+   "stars": 2,
+   "firstSeen": "2026-12-03",
+   "top": [
+    "https://github.com/Ssss4562/redis-strike"
+   ]
+  },
   "CVE-2026-66747": {
    "repos": 1,
    "stars": 3,
@@ -46035,7 +46254,7 @@
   },
   "CVE-2026-67276": {
    "repos": 4,
-   "stars": 109,
+   "stars": 111,
    "firstSeen": "2026-09-06",
    "top": [
     "https://github.com/dinosn/mikrotrick-poc",
@@ -46094,7 +46313,7 @@
    "firstSeen": "2026-09-18",
    "top": [
     "https://github.com/suominen/pppoeject",
-    "https://github.com/0xBlackash/CVE-2026-68121",
+    "https://github.com/achrafzaryouh/CVE-2026-68121",
     "https://github.com/HORKimhab/CVE-2026-68121"
    ]
   },
@@ -46155,8 +46374,8 @@
    "stars": 2,
    "firstSeen": "2026-08-13",
    "top": [
-    "https://github.com/fevar54/CVE-2026-68820-Mitigation-PoC-",
     "https://github.com/ubitquity/Windows-WinSock-UAF-Mitigation",
+    "https://github.com/fevar54/CVE-2026-68820-Mitigation-PoC-",
     "https://github.com/HORKimhab/CVE-2026-68820"
    ]
   },
@@ -46221,6 +46440,15 @@
     "https://github.com/Saku0512/reprokit-go-git-cve-2026-71557-lab"
    ]
   },
+  "CVE-2026-71851": {
+   "repos": 2,
+   "stars": 0,
+   "firstSeen": "2026-08-31",
+   "top": [
+    "https://github.com/brendonlee20042004-sys/weakrng-sweep",
+    "https://github.com/tasee1/weakrng-sweep"
+   ]
+  },
   "CVE-2026-72708": {
    "repos": 2,
    "stars": 2,
@@ -46263,7 +46491,7 @@
    "top": [
     "https://github.com/EQSTLab/CVE-2026-72898",
     "https://github.com/4minx/CVE-2026-72898",
-    "https://github.com/0xBlackash/CVE-2026-72898"
+    "https://github.com/achrafzaryouh/CVE-2026-72898"
    ]
   },
   "CVE-2026-7299": {
@@ -46322,7 +46550,7 @@
    "firstSeen": "2026-09-18",
    "top": [
     "https://github.com/suominen/diagspill",
-    "https://github.com/0xBlackash/CVE-2026-74469",
+    "https://github.com/achrafzaryouh/CVE-2026-74469",
     "https://github.com/HORKimhab/CVE-2026-74469"
    ]
   },
@@ -46375,7 +46603,7 @@
   },
   "CVE-2026-75604": {
    "repos": 4,
-   "stars": 111,
+   "stars": 113,
    "firstSeen": "2026-08-25",
    "top": [
     "https://github.com/rafabd1/CVE-2026-75604-poc",
@@ -46384,7 +46612,7 @@
    ]
   },
   "CVE-2026-75650": {
-   "repos": 7,
+   "repos": 8,
    "stars": 8,
    "firstSeen": "2026-09-07",
    "top": [
@@ -46422,14 +46650,14 @@
    "stars": 2,
    "firstSeen": "2026-09-15",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-76461",
+    "https://github.com/achrafzaryouh/CVE-2026-76461",
     "https://github.com/S3v3n-JG/CVE-2026-76461",
     "https://github.com/fevar54/CVE-2026-76461-Detection-Kit-"
    ]
   },
   "CVE-2026-76466": {
    "repos": 4,
-   "stars": 10,
+   "stars": 11,
    "firstSeen": "2026-11-05",
    "top": [
     "https://github.com/dinosn/cve-2026-76466",
@@ -46489,6 +46717,14 @@
     "https://github.com/googlesky/CVE-2026-76954",
     "https://github.com/ansonhsu-ai/synology-dsm-cve-2026-76954-ste",
     "https://github.com/foxcornlab/synology-dsm-scanner"
+   ]
+  },
+  "CVE-2026-76964": {
+   "repos": 1,
+   "stars": 2,
+   "firstSeen": "2026-11-11",
+   "top": [
+    "https://github.com/foxcornlab/sap-patchday-scanner"
    ]
   },
   "CVE-2026-77312": {
@@ -46565,7 +46801,7 @@
   },
   "CVE-2026-78306": {
    "repos": 2,
-   "stars": 28,
+   "stars": 29,
    "firstSeen": "2026-09-20",
    "top": [
     "https://github.com/Wh02m1/CVE-2026-78306",
@@ -46640,7 +46876,7 @@
    "firstSeen": "2026-09-18",
    "top": [
     "https://github.com/suominen/dirtyah6",
-    "https://github.com/0xBlackash/CVE-2026-80844",
+    "https://github.com/achrafzaryouh/CVE-2026-80844",
     "https://github.com/HORKimhab/CVE-2026-80844"
    ]
   },
@@ -46650,7 +46886,7 @@
    "firstSeen": "2026-09-18",
    "top": [
     "https://github.com/suominen/tunderflow",
-    "https://github.com/0xBlackash/CVE-2026-81000",
+    "https://github.com/achrafzaryouh/CVE-2026-81000",
     "https://github.com/HORKimhab/CVE-2026-81000"
    ]
   },
@@ -46781,6 +47017,15 @@
     "https://github.com/HORKimhab/CVE-2026-83548-CVE-2026-83549"
    ]
   },
+  "CVE-2026-83603": {
+   "repos": 2,
+   "stars": 0,
+   "firstSeen": "2026-09-02",
+   "top": [
+    "https://github.com/OhWelp/CVE-2026-83603-LPE-PoC",
+    "https://github.com/ice-wzl/Netdata-CVE-2026-83603"
+   ]
+  },
   "CVE-2026-83681": {
    "repos": 1,
    "stars": 20,
@@ -46848,7 +47093,7 @@
    "top": [
     "https://github.com/watchtowrlabs/watchTowr-vs-Netscaler-CVE-2026-8451",
     "https://github.com/derekpreston81/CVE_ADC_IOC_2026",
-    "https://github.com/0xBlackash/CVE-2026-8451"
+    "https://github.com/achrafzaryouh/CVE-2026-8451"
    ]
   },
   "CVE-2026-8452": {
@@ -46885,7 +47130,7 @@
    "top": [
     "https://github.com/Y5neKO/CVE-2026-8461-EXP",
     "https://github.com/anyanything/CVE-2026-8461-PoC",
-    "https://github.com/0xBlackash/CVE-2026-8461"
+    "https://github.com/achrafzaryouh/CVE-2026-8461"
    ]
   },
   "CVE-2026-84616": {
@@ -47179,7 +47424,7 @@
    "stars": 1,
    "firstSeen": "2026-06-26",
    "top": [
-    "https://github.com/0xBlackash/CVE-2026-8932",
+    "https://github.com/achrafzaryouh/CVE-2026-8932",
     "https://github.com/nimaarek/CVE-2026-8932-PoC"
    ]
   },
@@ -47202,7 +47447,7 @@
    ]
   },
   "CVE-2026-90436": {
-   "repos": 5,
+   "repos": 6,
    "stars": 4,
    "firstSeen": "2026-11-10",
    "top": [
@@ -47388,7 +47633,7 @@
    ]
   },
   "CVE-2026-93687": {
-   "repos": 3,
+   "repos": 4,
    "stars": 0,
    "firstSeen": "2026-09-24",
    "top": [
@@ -47423,12 +47668,13 @@
    ]
   },
   "CVE-2026-94127": {
-   "repos": 2,
+   "repos": 3,
    "stars": 15,
    "firstSeen": "2026-09-23",
    "top": [
     "https://github.com/watchtowrlabs/watchTowr-vs-f5-bigip-PreAuth-RCE-CVE-2026-94127",
-    "https://github.com/FurkanKAYAPINAR/CVE-2026-94127"
+    "https://github.com/FurkanKAYAPINAR/CVE-2026-94127",
+    "https://github.com/joomo-enterprises/f5-bigip-cve-2026-94127"
    ]
   },
   "CVE-2026-94128": {
@@ -47565,6 +47811,15 @@
     "https://github.com/woshigenm/CVE-2026-97555"
    ]
   },
+  "CVE-2026-97629": {
+   "repos": 2,
+   "stars": 0,
+   "firstSeen": "2026-10-21",
+   "top": [
+    "https://github.com/PhiNode-Labs/nginx-cve-2026-97629",
+    "https://github.com/joomo-enterprises/nginx-cve-2026-97629"
+   ]
+  },
   "CVE-2026-97631": {
    "repos": 3,
    "stars": 3,
@@ -47590,7 +47845,7 @@
    "top": [
     "https://github.com/G4sp4rCS/CVE-2026-97798-exploit",
     "https://github.com/j0wii/CVE-2026-97798_LPE_Windows",
-    "https://github.com/0xBlackash/CVE-2026-97798"
+    "https://github.com/achrafzaryouh/CVE-2026-97798"
    ]
   },
   "CVE-2026-97859": {
@@ -47612,13 +47867,13 @@
    ]
   },
   "CVE-2026-98232": {
-   "repos": 3,
-   "stars": 1,
+   "repos": 7,
+   "stars": 7,
    "firstSeen": "2026-12-01",
    "top": [
-    "https://github.com/suominen/CVE-2026-98232",
-    "https://github.com/0xBlackash/CVE-2026-98232",
-    "https://github.com/Pauloxc6/usb2shell-check"
+    "https://github.com/tc4dy/CVE-2026-98232-PoC-Exploit",
+    "https://github.com/SanWRoot/USB2Shell-POC",
+    "https://github.com/suominen/CVE-2026-98232"
    ]
   },
   "CVE-2026-98256": {
@@ -47631,7 +47886,7 @@
    ]
   },
   "CVE-2026-98260": {
-   "repos": 78,
+   "repos": 80,
    "stars": 82,
    "firstSeen": "2026-10-18",
    "top": [
@@ -47650,7 +47905,7 @@
   },
   "CVE-2026-98432": {
    "repos": 85,
-   "stars": 48,
+   "stars": 51,
    "firstSeen": "2026-09-26",
    "top": [
     "https://github.com/tc4dy/CVE-2026-98432-PoC-Exploit",
@@ -47676,11 +47931,11 @@
   },
   "CVE-2026-99233": {
    "repos": 2,
-   "stars": 0,
+   "stars": 4,
    "firstSeen": "2026-11-27",
    "top": [
-    "https://github.com/gsymasd/CVE-2026-99233",
-    "https://github.com/Aoki-Shinshi/CVE-2026-99233"
+    "https://github.com/Aoki-Shinshi/CVE-2026-99233",
+    "https://github.com/gsymasd/CVE-2026-99233"
    ]
   },
   "CVE-2026-99288": {
@@ -47704,22 +47959,22 @@
    ]
   },
   "CVE-2026-99362": {
-   "repos": 9,
+   "repos": 10,
    "stars": 6,
    "firstSeen": "2026-11-26",
    "top": [
-    "https://github.com/dinosn/CVE-2026-99362",
     "https://github.com/Anhydrite/nfs2root",
-    "https://github.com/0xBlackash/CVE-2026-99362"
+    "https://github.com/dinosn/CVE-2026-99362",
+    "https://github.com/CaptainAI-Labs/CVE-2026-99362"
    ]
   },
   "CVE-2026-99491": {
-   "repos": 10,
-   "stars": 16,
+   "repos": 16,
+   "stars": 24,
    "firstSeen": "2026-11-20",
    "top": [
-    "https://github.com/Yunnijian/CVE-2026-99491",
     "https://github.com/aapplle/uhidroot",
+    "https://github.com/Yunnijian/CVE-2026-99491",
     "https://github.com/woshigenm/CVE-2026-99491"
    ]
   },
